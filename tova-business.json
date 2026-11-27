@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-11-27T01:38:58.809Z",
+  "slug": "napaintinganddecorating",
+  "name": "NA Painting & Decorating",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Painters & decorators",
+    "niche": "painters & decorators",
+    "group": "Trades & construction"
+  },
+  "contact": {
+    "phone": "+642108812374",
+    "email": "greg@napaintinganddecorating.com",
+    "address": "106 Chinnerys Rd, Woodend"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/103898728641315"
+  },
+  "about": {
+    "overview": "Who we are. At NA Painting and decorating we are passionate and reliable painters who specialise in all types of residential and light commercial projects including heritage and character homes. Our Director, Greg Anderson, has over 20 years experience in the painting and decorating industry with",
+    "tagline": "Home",
+    "services": [
+      "Who we are.",
+      "Services Include",
+      "Relaxation spaces",
+      "Bathrooms",
+      "Living areas"
+    ]
+  },
+  "before": {
+    "url": "https://www.napaintinganddecorating.com/",
+    "domain": "napaintinganddecorating.com",
+    "finalUrl": "https://www.napaintinganddecorating.com/",
+    "title": "Home",
+    "pages": 7,
+    "score": 45,
+    "assessedAt": "2026-11-26T13:30:01.938Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "weak-title",
+        "title": "Weak or missing page title",
+        "evidence": "Title is just \"Home\"."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "8 of 9 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/na-painting-decorating/",
+    "repoUrl": "https://github.com/tova-studio/na-painting-decorating",
+    "generator": "claude",
+    "accent": "#7f6000",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-11-27T01:38:58.809Z"
+  }
+}
